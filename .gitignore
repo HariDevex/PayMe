@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+release/
+build/
+*.log
+.env
+.env.*
+!.env.example
+pgdata/
+data/
+.backups/
+test-artifacts/
+coverage/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
